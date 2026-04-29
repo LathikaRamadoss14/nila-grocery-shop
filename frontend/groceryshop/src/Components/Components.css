@@ -1,0 +1,33 @@
+.contact-container{
+    font-family: 'Times New Roman', Times, serif;
+    background: linear-gradient(to right, black, rgb(20, 20, 183),rgb(51, 191, 246),rgb(20,20,183),black);
+    text-shadow: 1px 1px black;
+}
+
+/* Animations for About Page */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-in-up {
+    animation: fadeInUp 1s ease-out;
+}
+
+.animate-fade-in-up.delay-1 {
+    animation-delay: 0.2s;
+}
+
+.animate-fade-in-up.delay-2 {
+    animation-delay: 0.4s;
+}
+
+.animate-fade-in-up.delay-3 {
+    animation-delay: 0.6s;
+}
